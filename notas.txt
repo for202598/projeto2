@@ -2,3 +2,4 @@ Linha 1
 #Linha 2 Corrigida manualmente
 linha 2 - Branch Funcionalidade1
 linha 3 - Branch Funcionalidade2 # Corrigida após o conflito de merge
+nova linha na branch nova
